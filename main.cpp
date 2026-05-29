@@ -3,7 +3,7 @@
 #include "SistemaArquivos.h"
 
 using namespace std;
-// Thiago Isac Aguiar Silva | Gabriel Ferreira Mizerani Almeida
+
 
 void exibirMenu(){
     cout << "Escolha uma opcao: " << endl;
